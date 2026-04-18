@@ -1,0 +1,6 @@
+{
+  "name": "ChromaFit",
+  "description": "Real-time garment color changing tool using canvas pixel manipulation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
